@@ -1,0 +1,67 @@
+.
+├── GOOS=windows
+├── containers
+│   └── Dockerfile
+├── notify
+│   ├── go.mod
+│   ├── go.sum
+│   ├── integration_test.go
+│   ├── notify.go
+│   ├── notify_darwin.go
+│   ├── notify_linux.go
+│   ├── notify_test.go
+│   └── notify_windows.go
+├── pomo
+│   ├── GOOS=windows
+│   ├── LICENSE
+│   ├── app
+│   │   ├── app.go
+│   │   ├── buttons.go
+│   │   ├── grid.go
+│   │   ├── notification.go
+│   │   ├── notification_stub.go
+│   │   ├── summaryWidgets.go
+│   │   └── widgets.go
+│   ├── cmd
+│   │   ├── repoinmemory.go
+│   │   ├── reposqlite.go
+│   │   └── root.go
+│   ├── go.mod
+│   ├── go.sum
+│   ├── main.go
+│   ├── pomo
+│   ├── pomo.code-workspace
+│   ├── pomo.db
+│   ├── pomo.exe
+│   ├── pomodoro
+│   │   ├── inmemory_test.go
+│   │   ├── interval.go
+│   │   ├── interval_test.go
+│   │   ├── repository
+│   │   │   ├── inMemory.go
+│   │   │   └── sqlite3.go
+│   │   ├── sqlite3_test.go
+│   │   └── summary.go
+│   ├── releases
+│   │   ├── darwin
+│   │   │   ├── amd64
+│   │   │   │   └── pomo
+│   │   │   └── arm64
+│   │   │       └── pomo
+│   │   ├── linux
+│   │   │   ├── amd64
+│   │   │   │   └── pomo
+│   │   │   ├── arm
+│   │   │   │   └── pomo
+│   │   │   └── arm64
+│   │   │       └── pomo
+│   │   └── windows
+│   │       ├── amd64
+│   │       │   └── pomo.exe
+│   │       └── arm
+│   │           └── pomo.exe
+│   └── scripts
+│       └── cross_build.sh
+└── pomo-tree.txt
+
+20 directories, 45 files

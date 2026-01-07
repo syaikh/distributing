@@ -1,0 +1,8 @@
+GOOS=windows
+.DS_Store
+.vscode
+source-with-db.tar.gz
+releases/
+*.exe
+*code-workspace
+/pomo/pomo
